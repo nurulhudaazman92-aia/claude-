@@ -13,6 +13,7 @@ F_EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 CRIMSON = (214, 31, 63); YELLOW = (255, 222, 60); WHITE = (255, 255, 255); INK = (20, 20, 24)
 GOLD = (255, 200, 60)
 O = src_to_out
+CAPTIONS = os.environ.get("CAPTIONS", "0") == "1"
 PREVIEW = [float(x) for x in os.environ.get("PREVIEW", "").split(",") if x]
 
 # ---------------------------------------------------------------- utils
@@ -471,7 +472,7 @@ def overlays(layer, t):
               ease_out_back(prog(t, O(27.95), 0.3)), -2, w[1] if t >= O(27.95) else 0)
     draw_confetti(layer, t, O(27.85))
 
-    if t < TALK_DUR:
+    if CAPTIONS and t < TALK_DUR:
         draw_captions(layer, t)
 
 # ---------------------------------------------------------------- end card
