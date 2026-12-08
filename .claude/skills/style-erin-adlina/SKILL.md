@@ -9,6 +9,14 @@ Guna skill ni bila user minta "style erin adlina" (atau "style majalah") untuk E
 
 PENTING: tiru GAYA sahaja. Jangan letak handle, watermark, nama atau logo pencipta asal dalam hasil. Guna handle/nama user sendiri; kalau tiada, tanya atau biarkan kosong.
 
+## 0. Profil user (guna secara automatik)
+- Nama: Huda Azman — "Kakak AIA Johor", ejen takaful AIA Public Takaful (Johor)
+- Handle TikTok & Instagram: **@aiajb_huda** (sama untuk kedua-dua)
+- Anugerah: AIA Elite Pro Life Planner 2022, AIA Health Advisor 2023, AIA Life Advisor 2024
+- Niche: Takaful · Hijabstyling · Family. Platform: TikTok + IG Reels (9:16)
+- Letak handle kecil (kicker emas, huruf kecil) di cover pembuka & penutup sahaja; jangan watermark sepanjang video
+- Jangan masukkan nombor telefon/link WhatsApp dalam video melainkan user minta
+
 ## 1. Format
 - 9:16, 1080x1920, 30 fps, H.264 (crf 18) + AAC 192k, faststart
 - Footage penuh skrin (bukan dalam kad). Semua grafik di SEPERTIGA ATAS (y 80–620) supaya muka tak tertutup
